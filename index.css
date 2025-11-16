@@ -1,0 +1,55 @@
+.container{
+    width: 500px;
+    height: 600px;
+    padding: 20px;
+    padding-left: 60px;
+    box-shadow: rgba(100,100,111,0.2)0px 7px 29px 0px;
+    gap: 0;
+
+}
+.product{
+    width: 300px;
+    height: 400px;
+ 
+}
+.product img{
+    width: 100%;
+    
+}
+h3{
+    font-weight: 400;
+
+}
+p{
+    color: gray;
+}
+.dis{
+    display: flex;
+    gap: 20px;
+
+}
+.dis> img{
+    width: 20%;
+    height: 10%;
+}
+.price{
+    display: flex;
+    gap: 20px;
+}
+.price>p{
+    color: black;
+}
+.dis>p{
+    background-color: green;
+    color: white;
+    width: 50px;
+    padding: 5px;
+    text-align: center;
+}
+button{
+    background-color: green;
+    color: white;
+    padding: 4px;
+    height: 40px;
+    
+}
